@@ -1,0 +1,268 @@
+/* ============================================================
+   JARCO — Servicios Sanitarios 24/7
+   Colors & Type Tokens
+   ============================================================ */
+
+/* ---- Webfonts (Google Fonts — pinned) ---- */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* ============================================================
+     BRAND PALETTE — sampled from the JARCO logo
+     ============================================================ */
+
+  /* Primary: Navy — sampled from the official logo SVG (#02203E) */
+  --jarco-navy-900: #01172d;
+  --jarco-navy-800: #021c37;
+  --jarco-navy-700: #02203e;   /* PRIMARY — from logo */
+  --jarco-navy-600: #0c3258;
+  --jarco-navy-500: #244a72;
+  --jarco-navy-300: #6783a8;
+  --jarco-navy-100: #d3dceb;
+  --jarco-navy-50:  #eef1f7;
+
+  /* Action: Orange — sampled from the official logo SVG (#FE8904) */
+  --jarco-orange-900: #a85a00;
+  --jarco-orange-700: #d97500;
+  --jarco-orange-500: #fe8904;  /* PRIMARY ORANGE — from logo */
+  --jarco-orange-300: #ffb463;
+  --jarco-orange-100: #ffe5ca;
+  --jarco-orange-50:  #fff5e8;
+
+  /* Accent: Yellow — sampled from the official logo SVG (#FCCE09) */
+  --jarco-yellow-700: #b89200;
+  --jarco-yellow-500: #fcce09;  /* PRIMARY YELLOW — from logo */
+  --jarco-yellow-300: #ffdf66;
+  --jarco-yellow-100: #fff2c0;
+  --jarco-yellow-50:  #fffae0;
+
+  /* Neutrals (warm gray scale) */
+  --jarco-white:    #ffffff;
+  --jarco-gray-50:  #f7f8fa;
+  --jarco-gray-100: #eef0f4;
+  --jarco-gray-200: #dde1e8;
+  --jarco-gray-300: #c2c8d2;
+  --jarco-gray-400: #8e96a4;
+  --jarco-gray-500: #5f6878;
+  --jarco-gray-700: #2f3540;
+  --jarco-gray-900: #131822;
+
+  /* Semantic */
+  --jarco-success: #2f9e44;
+  --jarco-warning: #ffc60b;
+  --jarco-danger:  #e03131;
+  --jarco-info:    #1c7ed6;
+
+  /* ============================================================
+     SEMANTIC TOKENS — use these in components
+     ============================================================ */
+
+  /* Surface */
+  --bg:           var(--jarco-white);
+  --bg-muted:     var(--jarco-gray-50);
+  --bg-inverse:   var(--jarco-navy-700);
+  --bg-accent:    var(--jarco-yellow-50);
+
+  /* Foreground */
+  --fg:           var(--jarco-navy-900);
+  --fg-1:         var(--jarco-navy-700);   /* headings / strong */
+  --fg-2:         var(--jarco-gray-700);   /* body */
+  --fg-3:         var(--jarco-gray-500);   /* meta / caption */
+  --fg-inverse:   var(--jarco-white);
+  --fg-on-orange: var(--jarco-white);
+  --fg-on-yellow: var(--jarco-navy-900);
+
+  /* Action */
+  --action:        var(--jarco-orange-500);
+  --action-hover:  var(--jarco-orange-700);
+  --action-press:  var(--jarco-orange-900);
+  --action-bg-soft: var(--jarco-orange-50);
+
+  /* Accent */
+  --accent:        var(--jarco-yellow-500);
+  --accent-hover:  var(--jarco-yellow-700);
+
+  /* Borders */
+  --border:        var(--jarco-gray-200);
+  --border-strong: var(--jarco-gray-300);
+  --border-focus:  var(--jarco-orange-500);
+
+  /* ============================================================
+     TYPOGRAPHY
+     ============================================================ */
+
+  --font-display: 'Oswald', 'Saira Condensed', 'Impact', sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+
+  /* Scale (1.250 — major third) */
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-30: 30px;
+  --fs-36: 36px;
+  --fs-48: 48px;
+  --fs-60: 60px;
+  --fs-72: 72px;
+
+  /* Weights */
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+  --fw-black:   800;
+
+  /* Line heights */
+  --lh-tight: 1.05;
+  --lh-snug:  1.2;
+  --lh-base:  1.5;
+  --lh-loose: 1.7;
+
+  /* Tracking */
+  --tracking-tight:  -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.04em;
+  --tracking-display: 0.02em;
+  --tracking-eyebrow: 0.14em;
+
+  /* ============================================================
+     SPACING — 4px base
+     ============================================================ */
+  --s-1:  4px;
+  --s-2:  8px;
+  --s-3:  12px;
+  --s-4:  16px;
+  --s-5:  20px;
+  --s-6:  24px;
+  --s-8:  32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+  --s-24: 96px;
+
+  /* ============================================================
+     RADII — modest, professional. No huge pill cards.
+     ============================================================ */
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-pill: 999px;
+
+  /* ============================================================
+     SHADOWS — soft, no flashy glows
+     ============================================================ */
+  --shadow-xs: 0 1px 2px rgba(14, 42, 71, 0.06);
+  --shadow-sm: 0 2px 6px rgba(14, 42, 71, 0.08);
+  --shadow-md: 0 6px 18px rgba(14, 42, 71, 0.10);
+  --shadow-lg: 0 16px 40px rgba(14, 42, 71, 0.14);
+  --shadow-cta: 0 8px 24px rgba(255, 138, 0, 0.32);
+
+  /* Container */
+  --container-max: 1200px;
+  --container-pad: clamp(16px, 4vw, 32px);
+}
+
+/* ============================================================
+   SEMANTIC ELEMENT STYLES
+   Apply with class .jarco-type, or use these vars directly
+   ============================================================ */
+
+.jarco-type, .jarco-type * { font-family: var(--font-body); color: var(--fg-2); }
+
+.h-display {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 7vw, 72px);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--fg-1);
+  text-transform: uppercase;
+}
+
+.h1 {
+  font-family: var(--font-display);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-display);
+  color: var(--fg-1);
+  text-transform: uppercase;
+}
+
+.h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-36);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-display);
+}
+
+.h3 {
+  font-family: var(--font-body);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+}
+
+.h4 {
+  font-family: var(--font-body);
+  font-size: var(--fs-20);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--action);
+}
+
+.lead {
+  font-family: var(--font-body);
+  font-size: var(--fs-20);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-base);
+  color: var(--fg-2);
+}
+
+.body {
+  font-family: var(--font-body);
+  font-size: var(--fs-16);
+  line-height: var(--lh-base);
+  color: var(--fg-2);
+}
+
+.body-sm {
+  font-family: var(--font-body);
+  font-size: var(--fs-14);
+  line-height: var(--lh-base);
+  color: var(--fg-2);
+}
+
+.meta {
+  font-family: var(--font-body);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-base);
+  color: var(--fg-3);
+  letter-spacing: var(--tracking-wide);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-14);
+  color: var(--fg-2);
+}

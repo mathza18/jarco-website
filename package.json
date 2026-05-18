@@ -1,0 +1,23 @@
+{
+  "name": "jarco-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de JARCO — Servicios Sanitarios 24/7 · Atención inmediata a urgencias de destape y fugas en la Región Metropolitana.",
+  "homepage": "https://www.jarco.cl",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve . -p 3000"
+  },
+  "keywords": [
+    "destape-alcantarillado",
+    "gasfiteria",
+    "fugas-de-gas",
+    "fugas-de-agua",
+    "fosa-septica",
+    "santiago",
+    "chile",
+    "24-7"
+  ],
+  "author": "JARCO Obras Menores",
+  "license": "UNLICENSED"
+}
